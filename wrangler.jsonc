@@ -1,0 +1,10 @@
+{
+  // Site da encosta.aê (encostaae.com): o Cloudflare entrega os arquivos da pasta "publico"
+  "name": "site-encosta",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./publico",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
