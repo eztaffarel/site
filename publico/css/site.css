@@ -45,8 +45,8 @@ h1 .verde::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1
 
 /* ilustração celular + placa */
 .cena{position:relative;height:380px}
-.cena .placa{position:absolute;left:8%;bottom:10px;width:230px;border-radius:22px;background:var(--branco);padding:10px;transform:rotate(-6deg);box-shadow:var(--sombra);animation:flutua 6s ease-in-out infinite}
-.cena .placa img{border-radius:14px}
+.cena .placa{position:absolute;left:6%;bottom:0;width:250px;transform:rotate(-6deg);animation:flutua 6s ease-in-out infinite;filter:drop-shadow(0 26px 30px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(181,245,43,.15))}
+.cena .placa img{width:100%;height:auto}
 .cena .cel{position:absolute;right:6%;top:6px;width:150px;height:290px;border-radius:32px;background:var(--preto2);border:3px solid #333;box-shadow:0 30px 60px rgba(0,0,0,.5);transform:rotate(14deg);animation:encosta 3.2s ease-in-out infinite;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px}
 .cel .tela-ok{width:64px;height:64px;border-radius:50%;background:var(--verde);display:grid;place-items:center;color:var(--preto);font-weight:800;font-size:30px}
 .cel .estrelas{color:var(--verde);letter-spacing:2px;font-size:18px}
@@ -218,7 +218,7 @@ footer{background:var(--preto);color:var(--branco);padding:90px 0 36px;position:
 @media (max-width:980px){
   .hero-topo{grid-template-columns:1fr}
   .cena{height:300px;max-width:420px;width:100%;margin:6px auto -10px}
-  .modelos{grid-template-columns:repeat(3,1fr)}
+  .modelos{grid-template-columns:repeat(2,1fr)}
   .ofertas{grid-template-columns:1fr}
 }
 @media (max-width:760px){
@@ -240,8 +240,7 @@ footer{background:var(--preto);color:var(--branco);padding:90px 0 36px;position:
 }
 @media (max-width:760px){
   .cena{height:250px;max-width:340px;margin:14px auto -20px}
-  .cena .placa{width:150px;left:4%;padding:7px;border-radius:18px}
-  .cena .placa img{border-radius:11px}
+  .cena .placa{width:160px;left:4%}
   .cena .cel{width:104px;height:200px;border-radius:24px;right:6%;padding:10px;gap:7px}
   .cel .tela-ok{width:44px;height:44px;font-size:21px}
   .cel .estrelas{font-size:13px}
@@ -282,3 +281,12 @@ footer{background:var(--preto);color:var(--branco);padding:90px 0 36px;position:
 .final-verde .btn-preto{box-shadow:0 8px 0 rgba(0,0,0,.25)}
 @media (max-width:980px){.hero-painel .grade{grid-template-columns:1fr}.abas{grid-template-columns:repeat(2,1fr)}.aba.verde{grid-column:span 2}}
 @media (max-width:760px){.abas{grid-template-columns:1fr}.aba.destaque,.aba.verde{grid-column:auto}.final-verde{padding:30px}.final-verde .btn{width:100%}}
+
+/* destaques da home */
+a.modelo{text-decoration:none;display:flex;flex-direction:column}
+.modelo .foto.cheia{aspect-ratio:4/5;background:#111}
+.modelo .apartir{margin-top:10px;font-size:13px;color:var(--cinza)}
+.modelo .apartir b{color:var(--preto);font-size:17px}
+.ver-todos{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px}
+.ver-todos small{color:var(--cinza);font-size:14px;max-width:420px}
+@media (max-width:760px){.ver-todos .btn{width:100%;justify-content:center;white-space:normal;text-align:center}}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plaquinhas NFC · todos os modelos · encosta.aê</title>
+<meta name="description" content="Plaquinhas NFC e QR Code para Google, Instagram, Wi-Fi, Pix, WhatsApp e com a sua logo. Monte a sua sacolinha e faça o pedido pelo WhatsApp.">
+<meta property="og:title" content="Plaquinhas NFC · todos os modelos · encosta.aê">
+<meta property="og:description" content="Google, Instagram, Wi-Fi, Pix, WhatsApp e com a sua logo. Escolha e peça pelo WhatsApp.">
+<meta property="og:image" content="https://encostaae.com/img/og.jpg">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/plaquinhas.css">
+</head>
+<body class="pg-loja">
+
+<header>
+  <div class="wrap topo">
+    <a class="logo" href="./" aria-label="encosta.aê, início"><img src="img/logo-clara.png" alt="encosta.aê" width="900" height="177"></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="./#negocio">Para seu negócio</a>
+      <a href="plaquinhas" aria-current="page">Modelos</a>
+      <a href="./#revenda">Revender placas</a>
+      <a class="btn btn-verde" href="https://wa.me/5551997401410?text=Oi!%20Vim%20pelo%20site%20da%20encosta.a%C3%AA" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero hero-loja">
+    <div class="wrap">
+      <span class="olho escuro">● Catálogo</span>
+      <h1>Escolha a sua <span class="verde">plaquinha.</span></h1>
+      <p class="sub">Coloque na sacolinha os modelos que você quer e mande o pedido pelo WhatsApp. Eu confirmo a disponibilidade, o prazo e o frete antes de você pagar.</p>
+      <div class="selos">
+        <span>Sem mensalidade</span><span>NFC + QR Code</span><span>Chega configurada</span><span>Acima de 10 unidades: condição especial</span>
+      </div>
+    </div>
+  </section>
+
+  <nav class="chips" aria-label="Seções do catálogo"><div class="wrap" id="chips"></div></nav>
+
+  <div class="wrap" id="catalogo"></div>
+
+  <section class="wrap como">
+    <h2>Como funciona o pedido</h2>
+    <ol>
+      <li><b>Monte a sacolinha</b> com os modelos e as quantidades.</li>
+      <li><b>Mande pelo WhatsApp</b> com os seus dados. O pedido já vai prontinho.</li>
+      <li><b>Eu te respondo</b> com disponibilidade, prazo, frete e o valor final.</li>
+      <li><b>Pagou, configuro e envio.</b> A plaquinha chega pronta pra usar.</li>
+    </ol>
+    <p class="nota">Os valores são "a partir de" e podem mudar conforme a quantidade, a personalização e o frete. Fotos reais dos modelos; algumas são ilustrativas.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rodape">
+      <img src="img/logo-clara.png" alt="encosta.aê" width="900" height="177">
+      <nav aria-label="Rodapé">
+        <a href="./#negocio">Para seu negócio</a>
+        <a href="./#revenda">Revender placas</a>
+        <a href="https://wa.me/5551997401410" target="_blank" rel="noopener">(51) 99740-1410</a>
+      </nav>
+      <span>© 2026 encosta.aê</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" id="bolsa" class="bolsa" hidden aria-label="Abrir sacolinha">
+  <span class="ico">🛍️<i id="bolsa-n">0</i></span>
+  <span class="txt"><b id="bolsa-lbl">0 plaquinhas</b><small>a partir de <span id="bolsa-t">R$ 0,00</span></small></span>
+  <span class="ver">Ver sacolinha →</span>
+</button>
+
+<div id="gaveta" class="gaveta" aria-hidden="true">
+  <div class="painel-g" role="dialog" aria-modal="true" aria-labelledby="g-tit">
+    <div class="g-topo"><h2 id="g-tit">Sua sacolinha</h2><button type="button" id="fechar" aria-label="Fechar">✕</button></div>
+    <div id="lista"></div>
+    <div class="g-total"><span>Total estimado</span><b><small>a partir de</small> <span id="tot">R$ 0,00</span></b></div>
+    <p id="volume" class="volume" hidden>🎉 Mais de 10 plaquinhas: tem condição especial. Eu te passo no WhatsApp.</p>
+    <div id="feito" class="feito" hidden>Pedido enviado! Se o WhatsApp não abriu, <a href="https://wa.me/5551997401410" target="_blank" rel="noopener">clique aqui</a>.</div>
+
+    <form id="form-pedido" novalidate hidden>
+      <h3>Seus dados</h3>
+      <label>Nome<input name="nome" autocomplete="name" maxlength="120" required></label>
+      <label>WhatsApp<input id="f-zap" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(51) 99999-9999" required></label>
+      <label>Nome do negócio <small>(opcional)</small><input name="negocio" autocomplete="organization" maxlength="160"></label>
+      <label>Cidade e endereço<input name="cidade" autocomplete="street-address" placeholder="Ex.: Porto Alegre/RS, Rua..." maxlength="200" required></label>
+      <label>E-mail <small>(opcional)</small><input name="email" type="email" autocomplete="email" maxlength="160"></label>
+      <label>Alguma observação? <small>(opcional)</small><textarea name="obs" rows="2" maxlength="1000" placeholder="Cor, quantidade, ideia pra placa personalizada..."></textarea></label>
+      <label class="check"><input type="checkbox" name="ok"> Autorizo a encosta.aê a guardar estes dados e me chamar no WhatsApp sobre este pedido.</label>
+      <p id="erro" class="erro" role="alert"></p>
+      <button type="submit" class="btn btn-verde enviar">Enviar pedido no WhatsApp</button>
+      <p class="mini-nota">Valor final, prazo e frete são confirmados pelo WhatsApp antes do pagamento.</p>
+    </form>
+  </div>
+</div>
+
+<script src="js/site.js"></script>
+<script src="js/plaquinhas.js"></script>
+</body>
+</html>
