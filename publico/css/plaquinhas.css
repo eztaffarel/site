@@ -48,6 +48,13 @@ html{scroll-padding-top:140px}
 .pg-loja footer{padding:10px 0 110px}
 .pg-loja .rodape{margin-top:0;border:0}
 
+.tambem{padding:64px 20px 0}
+.tambem-caixa{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--verde);border-radius:var(--r);padding:30px 32px}
+.tambem-caixa h2{margin:0 0 6px;font-size:clamp(24px,3.2vw,34px);letter-spacing:-1px;line-height:1.1}
+.tambem-caixa p{margin:0;max-width:620px}
+.tambem-caixa .btn{background:var(--preto);color:var(--branco);flex:none}
+@media (max-width:760px){.tambem-caixa{flex-direction:column;align-items:flex-start;padding:24px}.tambem-caixa .btn{width:100%;justify-content:center;white-space:normal;text-align:center}}
+
 /* botão da sacolinha */
 .bolsa{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:14px;background:var(--preto);color:var(--branco);border:0;border-radius:999px;padding:10px 12px 10px 14px;font:inherit;cursor:pointer;box-shadow:0 16px 40px rgba(0,0,0,.35);max-width:calc(100% - 24px)}
 .bolsa[hidden]{display:none}

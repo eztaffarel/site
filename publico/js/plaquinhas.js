@@ -10,10 +10,7 @@ const SECOES=[
  {id:"google",nome:"Google",emoji:"⭐",capa:F+"g-premium-par.jpg",txt:"Mais avaliações 5 estrelas sem o cliente precisar procurar o seu perfil.",grupos:[
   {nome:"Em pé, pra balcão · 3D premium",txt:"O G em relevo, firme no balcão do caixa.",itens:[
    ["gp_preta","Google 3D · Preta",92,F+"g-premium-preta.jpg"],
-   ["gp_branca","Google 3D · Branca",92,F+"g-premium-branca.jpg"],
-   ["gp_dourada","Google 3D · Dourada",92,C+"gp_dourada.jpg",1],
-   ["gp_preta_dourada","Google 3D · Preta e dourada",92,C+"gp_preta_dourada.jpg",1],
-   ["gp_rosa","Google 3D · Rosa",92,C+"gp_rosa.jpg",1]]},
+   ["gp_branca","Google 3D · Branca",92,F+"g-premium-branca.jpg"],]},
   {nome:"Deitada, pra mesa · acrílico",txt:"Fica na mesa ou no balcão, com NFC e, em vários modelos, QR Code.",itens:[
    ["m_nfc_preta_deixe","Deixe sua avaliação · Preta",80,F+"g-deixe-preta.jpg"],
    ["m_nfc_branca_deixe","Deixe sua avaliação · Branca",80,F+"g-deixe-branca.jpg"],
@@ -23,16 +20,10 @@ const SECOES=[
    ["m_qr_azul","Sua opinião no Google · Azul",80,F+"g-opiniao-azul.jpg"],
    ["m_qr_rainbow","Nos avalie · Borda colorida",80,F+"g-nosavalie-branca.jpg"]]},
   {nome:"Em pé, com NFC + QR Code",txt:"Display em pé com as duas formas de acesso.",itens:[
-   ["cl_preta_qr","Nos avalie no Google · Preta",85,F+"g-classica-preta.jpg"],
-   ["cl_branca_qr","Clássica · Branca NFC + QR",85,C+"cl_branca_qr.jpg",1],
-   ["cl_preta_nfc","Clássica · Preta só NFC",85,C+"cl_preta_nfc.jpg",1],
-   ["cl_branca_nfc","Clássica · Branca só NFC",85,C+"cl_branca_nfc.jpg",1]]},
-  {nome:"De parede",txt:"Pra fixar na parede, perto da saída ou do caixa.",itens:[
-   ["gp_parede","Google · Placa de parede",92,C+"gp_parede.jpg",1]]},
+   ["cl_preta_qr","Nos avalie no Google · Preta",85,F+"g-classica-preta.jpg"],]},
+  {nome:"De parede",txt:"Pra fixar na parede, perto da saída ou do caixa.",itens:[]},
   {nome:"Vale Ouro",txt:"A linha temática Vale Ouro, em placa e em cesta.",itens:[
-   ["vo_placa","Vale Ouro · Placa NFC + QR",80,F+"g-valeouro.jpg"],
-   ["vo_cesta_preta","Vale Ouro · Cesta preta e laranja",249,C+"vo_cesta_preta.jpg",1],
-   ["vo_cesta_branca","Vale Ouro · Cesta branca e dourada",249,C+"vo_cesta_branca.jpg",1]]}
+   ["vo_placa","Vale Ouro · Placa NFC + QR",80,F+"g-valeouro.jpg"],]}
  ]},
  {id:"instagram",nome:"Instagram",emoji:"📸",capa:F+"ig-siga-par.jpg",txt:"Um toque e o cliente já está no seu perfil pra seguir.",grupos:[
   {nome:"Em pé · 3D premium",itens:[
@@ -41,44 +32,34 @@ const SECOES=[
   {nome:"Deitada · acrílico NFC + QR Code",itens:[
    ["ig_nfcqr","Siga no Instagram · Escura",80,F+"ig-siga-escura.jpg"],
    ["ig_siga","Siga nosso Instagram · Branca",80,F+"ig-siga-branca.jpg"]]},
-  {nome:"Chaveiro",itens:[
-   ["ig_chaveiro","Chaveiro Instagram NFC · pacote com 10",550,C+"ig_chaveiro.jpg",1]]}
+  {nome:"Chaveiro",itens:[]}
  ]},
  {id:"wifi",nome:"Wi-Fi",emoji:"📶",capa:F+"wifi-premium-preta.jpg",txt:"O cliente conecta no seu Wi-Fi sem pedir a senha.",grupos:[
   {itens:[
    ["wf_preta","Wi-Fi 3D · Preta (em pé)",85,F+"wifi-premium-preta.jpg"],
-   ["wf_branca","Wi-Fi 3D · Branca (em pé)",85,C+"wf_branca.jpg",1],
    ["sg_wifi","Conecte-se ao Wi-Fi · Acrílico",80,F+"wifi-conecte.jpg"]]}
  ]},
  {id:"pix",nome:"Pix",emoji:"💸",txt:"Abre o seu Pix sem o cliente digitar a chave.",grupos:[
-  {itens:[
-   ["px_preta","Pix · Preta",92,C+"px_preta.jpg",1],
-   ["px_branca","Pix · Branca",92,C+"px_branca.jpg",1],
-   ["px_dourada","Pix · Preta e dourada",92,C+"px_dourada.jpg",1]]}
+  {itens:[]}
  ]},
  {id:"whatsapp",nome:"WhatsApp",emoji:"💬",txt:"O cliente chama o seu negócio direto, sem salvar o número.",grupos:[
-  {itens:[
-   ["wa_preta","WhatsApp · Preta",92,C+"wa_preta.jpg",1],
-   ["wa_branca","WhatsApp · Branca",92,C+"wa_branca.jpg",1]]}
+  {itens:[]}
  ]},
  {id:"3em1",nome:"3 em 1",emoji:"✨",txt:"Pix, Instagram e Google na mesma plaquinha.",grupos:[
-  {itens:[
-   ["t_preta","3 em 1 · Preta",239,C+"t_preta.jpg",1],
-   ["t_branca","3 em 1 · Branca",239,C+"t_branca.jpg",1],
-   ["t_parede_preta","3 em 1 · Parede preta (dupla face)",239,C+"t_parede_preta.jpg",1],
-   ["t_parede_branca","3 em 1 · Parede branca (dupla face)",239,C+"t_parede_branca.jpg",1]]}
+  {itens:[]}
  ]},
  {id:"personalizada",nome:"Com a sua logo",emoji:"🎨",capa:F+"pers-par.jpg",txt:"A gente cria a arte com a identidade do seu negócio e te mostra antes de produzir.",grupos:[
   {itens:[
    ["pers","Placa personalizada com a sua logo",145,F+"pers-par.jpg"]]}
  ]},
  {id:"outros",nome:"Outros",emoji:"🚗",txt:"Modelos pra segmentos específicos.",grupos:[
-  {itens:[
-   ["sg_uber","Uber",80,C+"sg_uber.jpg",1],
-   ["sg_airbnb","Airbnb",80,C+"sg_airbnb.jpg",1]]}
+  {itens:[]}
  ]}
 ];
 
+// só fotos reais: tira os itens que eram imagem do catálogo e as seções que ficarem vazias
+SECOES.forEach(s=>{s.grupos.forEach(g=>g.itens=g.itens.filter(i=>!i[4]));s.grupos=s.grupos.filter(g=>g.itens.length)});
+for(let i=SECOES.length-1;i>=0;i--)if(!SECOES[i].grupos.length)SECOES.splice(i,1);
 const PROD={};SECOES.forEach(s=>s.grupos.forEach(g=>g.itens.forEach(i=>PROD[i[0]]={id:i[0],nome:i[1],preco:i[2],img:i[3],cat:!!i[4],secao:s.nome})));
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -103,7 +84,7 @@ function card(p){
   </article>`;
 }
 function catalogo(){
-  $("#chips").innerHTML=SECOES.map(s=>`<a href="#${s.id}">${s.emoji} ${esc(s.nome)}</a>`).join("");
+  $("#chips").innerHTML=SECOES.map(s=>`<a href="#${s.id}">${s.emoji} ${esc(s.nome)}</a>`).join("")+`<a href="#tambem">➕ Outros modelos</a>`;
   $("#catalogo").innerHTML=SECOES.map(s=>`<section class="secao" id="${s.id}">
     <div class="secao-topo">
       <div><h2>${s.emoji} ${esc(s.nome)}</h2><p>${esc(s.txt)}</p></div>
