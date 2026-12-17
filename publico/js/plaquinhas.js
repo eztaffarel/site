@@ -70,7 +70,7 @@ const SECOES=[
  ]},
  {id:"personalizada",nome:"Com a sua logo",emoji:"🎨",capa:F+"pers-par.jpg",txt:"A gente cria a arte com a identidade do seu negócio e te mostra antes de produzir.",grupos:[
   {itens:[
-   ["pers","Placa personalizada com a sua logo",145,F+"pers-alenha.jpg"]]}
+   ["pers","Placa personalizada com a sua logo",145,F+"pers-par.jpg"]]}
  ]},
  {id:"outros",nome:"Outros",emoji:"🚗",txt:"Modelos pra segmentos específicos.",grupos:[
   {itens:[

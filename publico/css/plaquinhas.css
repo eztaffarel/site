@@ -27,8 +27,6 @@ html{scroll-padding-top:140px}
 .prod .foto{aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#111;margin-bottom:12px}
 .prod .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .prod:hover .foto img{transform:scale(1.04)}
-.prod .foto.cat{background:#fff;display:grid;place-items:center;padding:14px}
-.prod .foto.cat img{object-fit:contain;height:auto;max-height:100%}
 .prod h4{margin:0 0 4px;font-size:15px;line-height:1.3;flex:1}
 .prod .preco{font-weight:800;font-size:19px;margin-bottom:10px}
 .prod .preco small{display:block;font-weight:500;font-size:12px;color:var(--cinza);letter-spacing:.02em}
